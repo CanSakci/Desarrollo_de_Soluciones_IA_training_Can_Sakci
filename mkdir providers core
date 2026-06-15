@@ -1,0 +1,4 @@
+mkdir providers core
+touch main.py requirements.txt .env README.md
+touch providers/__init__.py providers/openai_provider.py providers/anthropic_provider.py providers/gemini_provider.py
+touch core/__init__.py core/chatbot.py core/conversation.py
